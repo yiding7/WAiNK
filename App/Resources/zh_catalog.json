@@ -1,0 +1,1495 @@
+{
+  "brands": {
+    "Acura": "讴歌",
+    "Alfa Romeo": "阿尔法·罗密欧",
+    "Alpine": "阿尔派",
+    "Aston Martin": "阿斯顿·马丁",
+    "Audi": "奥迪",
+    "BMW": "宝马",
+    "BYD": "比亚迪",
+    "Bentley": "宾利",
+    "Bugatti": "布加迪",
+    "Buick": "别克",
+    "Cadillac": "凯迪拉克",
+    "Chevrolet": "雪佛兰",
+    "Chrysler": "克莱斯勒",
+    "Citroen": "雪铁龙",
+    "Cupra": "库普拉",
+    "DS": "DS",
+    "Dacia": "达契亚",
+    "Dodge": "道奇",
+    "Ferrari": "法拉利",
+    "Fiat": "菲亚特",
+    "Fisker": "菲斯克",
+    "Ford": "福特",
+    "GMC": "GMC",
+    "Geely": "吉利",
+    "Genesis": "捷尼赛思",
+    "Great Wall": "长城",
+    "Haval": "哈弗",
+    "Honda": "本田",
+    "Hyundai": "现代",
+    "Infiniti": "英菲尼迪",
+    "Jaguar": "捷豹",
+    "Jeep": "Jeep",
+    "KTM": "KTM",
+    "Kia": "起亚",
+    "Koenigsegg": "科尼赛克",
+    "Lada": "拉达",
+    "Lamborghini": "兰博基尼",
+    "Lancia": "蓝旗亚",
+    "Land Rover": "路虎",
+    "Lexus": "雷克萨斯",
+    "Lincoln": "林肯",
+    "London Taxi": "伦敦出租车",
+    "Lotus": "路特斯",
+    "Lucid": "Lucid",
+    "MG": "名爵",
+    "Maserati": "玛莎拉蒂",
+    "Maxus": "上汽大通",
+    "Mazda": "马自达",
+    "McLaren": "迈凯伦",
+    "Mercedes-AMG": "梅赛德斯-AMG",
+    "Mercedes-Benz": "奔驰",
+    "Mini": "MINI",
+    "Mitsubishi": "三菱",
+    "Mitsuoka": "光冈",
+    "Nissan": "日产",
+    "Opel": "欧宝",
+    "Pagani": "帕加尼",
+    "Peugeot": "标致",
+    "Polestar": "极星",
+    "Porsche": "保时捷",
+    "Ram": "公羊",
+    "Renault": "雷诺",
+    "Rivian": "Rivian",
+    "Rolls-Royce": "劳斯莱斯",
+    "Seat": "西雅特",
+    "Skoda": "斯柯达",
+    "Smart": "smart",
+    "SsangYong": "双龙",
+    "Subaru": "斯巴鲁",
+    "Suzuki": "铃木",
+    "TVR": "TVR",
+    "Tesla": "特斯拉",
+    "Toyota": "丰田",
+    "Vauxhall": "沃克斯豪尔",
+    "Volkswagen": "大众",
+    "Volvo": "沃尔沃",
+    "Xiaomi": "小米",
+    "Li Auto": "理想",
+    "NIO": "蔚来",
+    "XPeng": "小鹏",
+    "Zeekr": "极氪",
+    "AITO": "问界",
+    "Leapmotor": "零跑",
+    "Denza": "腾势",
+    "Changan": "长安",
+    "Chery": "奇瑞",
+    "Aion": "埃安",
+    "AVATR": "阿维塔",
+    "Deepal": "深蓝",
+    "IM Motors": "智己",
+    "Voyah": "岚图",
+    "Lynk & Co": "领克",
+    "Yangwang": "仰望",
+    "Fangchengbao": "方程豹",
+    "Tank": "坦克",
+    "ORA": "欧拉",
+    "WEY": "魏牌",
+    "Hongqi": "红旗",
+    "Onvo": "乐道",
+    "Luxeed": "智界",
+    "Stelato": "享界",
+    "Jetour": "捷途",
+    "Exeed": "星途",
+    "Arcfox": "极狐",
+    "Roewe": "荣威",
+    "Wuling": "五菱",
+    "Baojun": "宝骏"
+  },
+  "brandAliases": {
+    "BYD": [
+      "比亚迪汽车"
+    ],
+    "Xiaomi": [
+      "小米汽车",
+      "XIAOMI EV",
+      "北京小米",
+      "北京小米汽车"
+    ],
+    "Li Auto": [
+      "理想汽车"
+    ],
+    "Geely": [
+      "吉利汽车"
+    ],
+    "Great Wall": [
+      "长城汽车",
+      "GWM"
+    ],
+    "Haval": [
+      "长城哈弗"
+    ],
+    "Mercedes-Benz": [
+      "梅赛德斯奔驰"
+    ],
+    "Honda": [
+      "广汽本田",
+      "东风本田"
+    ],
+    "Toyota": [
+      "一汽丰田",
+      "广汽丰田"
+    ],
+    "Volkswagen": [
+      "上汽大众",
+      "一汽大众",
+      "VW"
+    ],
+    "Changan": [
+      "长安汽车"
+    ],
+    "Aion": [
+      "广汽埃安"
+    ],
+    "IM Motors": [
+      "智己汽车",
+      "IM"
+    ],
+    "Lynk & Co": [
+      "LYNK&CO",
+      "领克汽车"
+    ],
+    "Deepal": [
+      "深蓝汽车"
+    ],
+    "WEY": [
+      "魏派"
+    ],
+    "Wuling": [
+      "上汽通用五菱",
+      "五菱汽车"
+    ],
+    "Hongqi": [
+      "一汽红旗"
+    ],
+    "Onvo": [
+      "乐道汽车"
+    ]
+  },
+  "models": [
+    {
+      "make": "Xiaomi",
+      "name": "SU7",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "Xiaomi",
+      "name": "YU7",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "Li Auto",
+      "name": "L6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Li Auto",
+      "name": "L7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Li Auto",
+      "name": "L8",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Li Auto",
+      "name": "L9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Li Auto",
+      "name": "MEGA",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Li Auto",
+      "name": "i6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Li Auto",
+      "name": "i8",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "NIO",
+      "name": "ET5",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "ET5T",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "ET7",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "ET9",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "ES6",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "ES7",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "ES8",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "EC6",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "NIO",
+      "name": "EC7",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "XPeng",
+      "name": "P5",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "P7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "P7i",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "G6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "G9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "X9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AITO",
+      "name": "M5",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AITO",
+      "name": "M7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AITO",
+      "name": "M8",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AITO",
+      "name": "M9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "C01",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "C10",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "C11",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "C16",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "T03",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Denza",
+      "name": "D9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Denza",
+      "name": "N7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Denza",
+      "name": "N8",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Denza",
+      "name": "Z9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "001",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "007",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "009",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "7X",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Tesla",
+      "name": "Model 3",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "Tesla",
+      "name": "Model Y",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "Tesla",
+      "name": "Model S",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "Tesla",
+      "name": "Model X",
+      "aliases": [],
+      "standalone": true
+    },
+    {
+      "make": "BYD",
+      "name": "汉",
+      "aliases": [
+        "HAN"
+      ],
+      "standalone": false,
+      "english": "HAN"
+    },
+    {
+      "make": "BYD",
+      "name": "秦",
+      "aliases": [
+        "Qin"
+      ],
+      "standalone": false,
+      "english": "Qin"
+    },
+    {
+      "make": "BYD",
+      "name": "宋",
+      "aliases": [
+        "Song"
+      ],
+      "standalone": false,
+      "english": "Song"
+    },
+    {
+      "make": "BYD",
+      "name": "唐",
+      "aliases": [
+        "Tang"
+      ],
+      "standalone": false,
+      "english": "Tang"
+    },
+    {
+      "make": "BYD",
+      "name": "元",
+      "aliases": [
+        "Yuan"
+      ],
+      "standalone": false,
+      "english": "Yuan"
+    },
+    {
+      "make": "BYD",
+      "name": "海豹",
+      "aliases": [
+        "Seal"
+      ],
+      "standalone": false,
+      "english": "Seal"
+    },
+    {
+      "make": "BYD",
+      "name": "海鸥",
+      "aliases": [
+        "Seagull"
+      ],
+      "standalone": false,
+      "english": "Seagull"
+    },
+    {
+      "make": "BYD",
+      "name": "海豚",
+      "aliases": [
+        "Dolphin"
+      ],
+      "standalone": false,
+      "english": "Dolphin"
+    },
+    {
+      "make": "BYD",
+      "name": "秦 PLUS",
+      "aliases": [
+        "秦PLUS",
+        "Qin Plus"
+      ],
+      "standalone": false,
+      "english": "Qin Plus"
+    },
+    {
+      "make": "BYD",
+      "name": "宋 PLUS",
+      "aliases": [
+        "宋PLUS",
+        "Song Plus"
+      ],
+      "standalone": false,
+      "english": "Song Plus"
+    },
+    {
+      "make": "BYD",
+      "name": "元 PLUS",
+      "aliases": [
+        "元PLUS",
+        "Yuan Plus"
+      ],
+      "standalone": false,
+      "english": "Yuan Plus"
+    },
+    {
+      "make": "BYD",
+      "name": "秦 L",
+      "aliases": [
+        "秦L",
+        "Qin L"
+      ],
+      "standalone": false,
+      "english": "Qin L"
+    },
+    {
+      "make": "Toyota",
+      "name": "普锐斯",
+      "aliases": [
+        "Prius"
+      ],
+      "standalone": true,
+      "english": "Prius"
+    },
+    {
+      "make": "Toyota",
+      "name": "凯美瑞",
+      "aliases": [
+        "Camry"
+      ],
+      "standalone": true,
+      "english": "Camry"
+    },
+    {
+      "make": "Toyota",
+      "name": "卡罗拉",
+      "aliases": [
+        "Corolla"
+      ],
+      "standalone": true,
+      "english": "Corolla"
+    },
+    {
+      "make": "Honda",
+      "name": "思域",
+      "aliases": [
+        "Civic"
+      ],
+      "standalone": true,
+      "english": "Civic"
+    },
+    {
+      "make": "Honda",
+      "name": "雅阁",
+      "aliases": [
+        "Accord"
+      ],
+      "standalone": true,
+      "english": "Accord"
+    },
+    {
+      "make": "Volkswagen",
+      "name": "高尔夫",
+      "aliases": [
+        "Golf"
+      ],
+      "standalone": true,
+      "english": "Golf"
+    },
+    {
+      "make": "Volkswagen",
+      "name": "帕萨特",
+      "aliases": [
+        "Passat"
+      ],
+      "standalone": true,
+      "english": "Passat"
+    },
+    {
+      "make": "Nissan",
+      "name": "轩逸",
+      "aliases": [
+        "Sylphy"
+      ],
+      "standalone": true,
+      "english": "Sylphy"
+    },
+    {
+      "make": "Porsche",
+      "name": "帕纳梅拉",
+      "aliases": [
+        "Panamera"
+      ],
+      "standalone": true,
+      "english": "Panamera"
+    },
+    {
+      "make": "Porsche",
+      "name": "卡宴",
+      "aliases": [
+        "Cayenne"
+      ],
+      "standalone": true,
+      "english": "Cayenne"
+    },
+    {
+      "make": "BYD",
+      "name": "宋 Pro",
+      "aliases": [
+        "Song Pro"
+      ],
+      "standalone": false,
+      "english": "Song Pro"
+    },
+    {
+      "make": "BYD",
+      "name": "宋 L",
+      "aliases": [
+        "Song L"
+      ],
+      "standalone": false,
+      "english": "Song L"
+    },
+    {
+      "make": "BYD",
+      "name": "海狮07 EV",
+      "aliases": [
+        "Sea Lion 07 EV"
+      ],
+      "standalone": false,
+      "english": "Sea Lion 07 EV"
+    },
+    {
+      "make": "BYD",
+      "name": "海豹06",
+      "aliases": [
+        "Seal 06"
+      ],
+      "standalone": false,
+      "english": "Seal 06"
+    },
+    {
+      "make": "BYD",
+      "name": "夏",
+      "aliases": [
+        "Xia"
+      ],
+      "standalone": false,
+      "english": "Xia"
+    },
+    {
+      "make": "BYD",
+      "name": "汉 L",
+      "aliases": [
+        "Han L"
+      ],
+      "standalone": false,
+      "english": "Han L"
+    },
+    {
+      "make": "BYD",
+      "name": "唐 L",
+      "aliases": [
+        "Tang L"
+      ],
+      "standalone": false,
+      "english": "Tang L"
+    },
+    {
+      "make": "Zeekr",
+      "name": "X",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "9X",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "007 GT",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Zeekr",
+      "name": "MIX",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Aion",
+      "name": "S",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Aion",
+      "name": "Y",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Aion",
+      "name": "V",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Aion",
+      "name": "RT",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Aion",
+      "name": "UT",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Changan",
+      "name": "UNI-T",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Changan",
+      "name": "UNI-K",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Changan",
+      "name": "UNI-V",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Changan",
+      "name": "CS75 PLUS",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Chery",
+      "name": "瑞虎8",
+      "aliases": [
+        "Tiggo 8"
+      ],
+      "standalone": false,
+      "english": "Tiggo 8"
+    },
+    {
+      "make": "Chery",
+      "name": "瑞虎7",
+      "aliases": [
+        "Tiggo 7"
+      ],
+      "standalone": false,
+      "english": "Tiggo 7"
+    },
+    {
+      "make": "Chery",
+      "name": "艾瑞泽8",
+      "aliases": [
+        "Arrizo 8"
+      ],
+      "standalone": false,
+      "english": "Arrizo 8"
+    },
+    {
+      "make": "Geely",
+      "name": "星越L",
+      "aliases": [
+        "Xingyue L"
+      ],
+      "standalone": false,
+      "english": "Xingyue L"
+    },
+    {
+      "make": "Geely",
+      "name": "星瑞",
+      "aliases": [
+        "Xingrui"
+      ],
+      "standalone": false,
+      "english": "Xingrui"
+    },
+    {
+      "make": "Geely",
+      "name": "博越",
+      "aliases": [
+        "Boyue"
+      ],
+      "standalone": false,
+      "english": "Boyue"
+    },
+    {
+      "make": "Geely",
+      "name": "帝豪",
+      "aliases": [
+        "Emgrand"
+      ],
+      "standalone": false,
+      "english": "Emgrand"
+    },
+    {
+      "make": "XPeng",
+      "name": "MONA M03",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "G7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "XPeng",
+      "name": "P7+",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Denza",
+      "name": "Z9 GT",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Denza",
+      "name": "N9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "B10",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Leapmotor",
+      "name": "B01",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Haval",
+      "name": "H6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Haval",
+      "name": "大狗",
+      "aliases": [
+        "Big Dog"
+      ],
+      "standalone": false,
+      "english": "Big Dog"
+    },
+    {
+      "make": "Haval",
+      "name": "猛龙",
+      "aliases": [
+        "Menglong"
+      ],
+      "standalone": false,
+      "english": "Menglong"
+    },
+    {
+      "make": "AVATR",
+      "name": "06",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AVATR",
+      "name": "07",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AVATR",
+      "name": "11",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "AVATR",
+      "name": "12",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Deepal",
+      "name": "SL03",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Deepal",
+      "name": "S05",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Deepal",
+      "name": "S07",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Deepal",
+      "name": "G318",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Deepal",
+      "name": "L07",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "IM Motors",
+      "name": "LS6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "IM Motors",
+      "name": "LS7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "IM Motors",
+      "name": "L6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "IM Motors",
+      "name": "L7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Voyah",
+      "name": "梦想家",
+      "aliases": [
+        "Dreamer"
+      ],
+      "standalone": false,
+      "english": "Dreamer"
+    },
+    {
+      "make": "Voyah",
+      "name": "追光",
+      "aliases": [
+        "Passion"
+      ],
+      "standalone": false,
+      "english": "Passion"
+    },
+    {
+      "make": "Voyah",
+      "name": "FREE",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Voyah",
+      "name": "知音",
+      "aliases": [
+        "Courage"
+      ],
+      "standalone": false,
+      "english": "Courage"
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "01",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "02",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "03",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "05",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "06",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "07",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "08",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "09",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "10",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "900",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "Z10",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Lynk & Co",
+      "name": "Z20",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Yangwang",
+      "name": "U7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Yangwang",
+      "name": "U8",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Yangwang",
+      "name": "U9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Fangchengbao",
+      "name": "豹5",
+      "aliases": [
+        "BAO 5"
+      ],
+      "standalone": false,
+      "english": "BAO 5"
+    },
+    {
+      "make": "Fangchengbao",
+      "name": "豹8",
+      "aliases": [
+        "BAO 8"
+      ],
+      "standalone": false,
+      "english": "BAO 8"
+    },
+    {
+      "make": "Fangchengbao",
+      "name": "钛3",
+      "aliases": [
+        "Tai 3"
+      ],
+      "standalone": false,
+      "english": "Tai 3"
+    },
+    {
+      "make": "Fangchengbao",
+      "name": "钛7",
+      "aliases": [
+        "Tai 7"
+      ],
+      "standalone": false,
+      "english": "Tai 7"
+    },
+    {
+      "make": "Tank",
+      "name": "300",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Tank",
+      "name": "400",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Tank",
+      "name": "500",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Tank",
+      "name": "700",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "ORA",
+      "name": "好猫",
+      "aliases": [
+        "Good Cat"
+      ],
+      "standalone": false,
+      "english": "Good Cat"
+    },
+    {
+      "make": "ORA",
+      "name": "闪电猫",
+      "aliases": [
+        "Lightning Cat"
+      ],
+      "standalone": false,
+      "english": "Lightning Cat"
+    },
+    {
+      "make": "ORA",
+      "name": "芭蕾猫",
+      "aliases": [
+        "Ballet Cat"
+      ],
+      "standalone": false,
+      "english": "Ballet Cat"
+    },
+    {
+      "make": "WEY",
+      "name": "蓝山",
+      "aliases": [
+        "Blue Mountain"
+      ],
+      "standalone": false,
+      "english": "Blue Mountain"
+    },
+    {
+      "make": "WEY",
+      "name": "高山",
+      "aliases": [
+        "Gaoshan"
+      ],
+      "standalone": false,
+      "english": "Gaoshan"
+    },
+    {
+      "make": "WEY",
+      "name": "摩卡",
+      "aliases": [
+        "Mocha"
+      ],
+      "standalone": false,
+      "english": "Mocha"
+    },
+    {
+      "make": "Hongqi",
+      "name": "H5",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "H6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "H9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "HS3",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "HS5",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "HS7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "E-HS9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Hongqi",
+      "name": "EH7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Onvo",
+      "name": "L60",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Onvo",
+      "name": "L90",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Luxeed",
+      "name": "S7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Luxeed",
+      "name": "R7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Stelato",
+      "name": "S9",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Stelato",
+      "name": "S9T",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Jetour",
+      "name": "旅行者",
+      "aliases": [
+        "Traveller"
+      ],
+      "standalone": false,
+      "english": "Traveller"
+    },
+    {
+      "make": "Jetour",
+      "name": "山海T2",
+      "aliases": [
+        "Shanhai T2"
+      ],
+      "standalone": false,
+      "english": "Shanhai T2"
+    },
+    {
+      "make": "Jetour",
+      "name": "X70",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Jetour",
+      "name": "X90",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Exeed",
+      "name": "瑶光",
+      "aliases": [
+        "Yaoguang"
+      ],
+      "standalone": false,
+      "english": "Yaoguang"
+    },
+    {
+      "make": "Exeed",
+      "name": "揽月",
+      "aliases": [
+        "Lanyue"
+      ],
+      "standalone": false,
+      "english": "Lanyue"
+    },
+    {
+      "make": "Exeed",
+      "name": "凌云",
+      "aliases": [
+        "Lingyun"
+      ],
+      "standalone": false,
+      "english": "Lingyun"
+    },
+    {
+      "make": "Arcfox",
+      "name": "阿尔法S",
+      "aliases": [
+        "Alpha S"
+      ],
+      "standalone": false,
+      "english": "Alpha S"
+    },
+    {
+      "make": "Arcfox",
+      "name": "阿尔法T",
+      "aliases": [
+        "Alpha T"
+      ],
+      "standalone": false,
+      "english": "Alpha T"
+    },
+    {
+      "make": "Arcfox",
+      "name": "考拉",
+      "aliases": [
+        "Kaola"
+      ],
+      "standalone": false,
+      "english": "Kaola"
+    },
+    {
+      "make": "Roewe",
+      "name": "i5",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Roewe",
+      "name": "i6",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Roewe",
+      "name": "RX5",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Roewe",
+      "name": "D7",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Roewe",
+      "name": "D5X",
+      "aliases": [],
+      "standalone": false
+    },
+    {
+      "make": "Wuling",
+      "name": "宏光MINIEV",
+      "aliases": [
+        "Hongguang Mini EV"
+      ],
+      "standalone": false,
+      "english": "Hongguang Mini EV"
+    },
+    {
+      "make": "Wuling",
+      "name": "缤果",
+      "aliases": [
+        "Bingo"
+      ],
+      "standalone": false,
+      "english": "Bingo"
+    },
+    {
+      "make": "Wuling",
+      "name": "星光",
+      "aliases": [
+        "Starlight"
+      ],
+      "standalone": false,
+      "english": "Starlight"
+    },
+    {
+      "make": "Baojun",
+      "name": "悦也",
+      "aliases": [
+        "Yep"
+      ],
+      "standalone": false,
+      "english": "Yep"
+    },
+    {
+      "make": "Baojun",
+      "name": "云朵",
+      "aliases": [
+        "Cloud"
+      ],
+      "standalone": false,
+      "english": "Cloud"
+    },
+    {
+      "make": "Baojun",
+      "name": "KiWi EV",
+      "aliases": [],
+      "standalone": false
+    }
+  ],
+  "verifiedGenerations": [
+    "tesla_model_3_original"
+  ],
+  "unreliableGenerations": [
+    "toyota_prius_4th_gen"
+  ]
+}

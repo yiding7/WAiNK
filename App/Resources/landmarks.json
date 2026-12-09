@@ -1,0 +1,753 @@
+[
+  {
+    "id": "pearl",
+    "name": {
+      "zh": "东方明珠广播电视塔",
+      "en": "Oriental Pearl Tower"
+    },
+    "city": {
+      "zh": "上海",
+      "en": "Shanghai"
+    },
+    "intro": {
+      "zh": "大小不一的球体串起这座矗立在陆家嘴江畔的电视塔。",
+      "en": "Spheres of different sizes rise along this television tower on the Lujiazui waterfront."
+    },
+    "aliases": [
+      "东方明珠",
+      "东方明珠电视塔"
+    ],
+    "region": "asia",
+    "modelLabel": "Oriental Pearl TV Tower"
+  },
+  {
+    "id": "canton",
+    "name": {
+      "zh": "广州塔",
+      "en": "Canton Tower"
+    },
+    "city": {
+      "zh": "广州",
+      "en": "Guangzhou"
+    },
+    "intro": {
+      "zh": "珠江南岸的塔身向内收束，形成广州人熟悉的“小蛮腰”。",
+      "en": "The tower’s twisting waist rises above the south bank of the Pearl River."
+    },
+    "aliases": [],
+    "region": "asia",
+    "modelLabel": "Canton Tower"
+  },
+  {
+    "id": "heaven",
+    "name": {
+      "zh": "天坛",
+      "en": "Temple of Heaven"
+    },
+    "city": {
+      "zh": "北京",
+      "en": "Beijing"
+    },
+    "intro": {
+      "zh": "祈年殿的三层蓝瓦圆顶，是北京天坛最醒目的标志。",
+      "en": "The blue triple roof of the Hall of Prayer for Good Harvests is the best-known sight in this Beijing temple complex."
+    },
+    "aliases": [
+      "祈年殿",
+      "天坛公园",
+      "天坛祈年殿",
+      "Hall of Prayer for Good Harvests"
+    ],
+    "region": "asia",
+    "modelLabel": "Temple of Heaven"
+  },
+  {
+    "id": "goose",
+    "name": {
+      "zh": "大雁塔",
+      "en": "Giant Wild Goose Pagoda"
+    },
+    "city": {
+      "zh": "西安",
+      "en": "Xi’an"
+    },
+    "intro": {
+      "zh": "这座方形砖塔立于大慈恩寺内，与玄奘取经归来的故事相连。",
+      "en": "This square brick pagoda at Daci’en Temple is associated with the pilgrim Xuanzang."
+    },
+    "aliases": [
+      "大慈恩寺大雁塔",
+      "Big Wild Goose Pagoda"
+    ],
+    "region": "asia",
+    "modelLabel": "Giant Wild Goose Pagoda"
+  },
+  {
+    "id": "buddha",
+    "name": {
+      "zh": "天坛大佛",
+      "en": "Tian Tan Buddha"
+    },
+    "city": {
+      "zh": "香港",
+      "en": "Hong Kong"
+    },
+    "intro": {
+      "zh": "这尊露天青铜坐佛俯瞰大屿山昂坪。",
+      "en": "This seated bronze Buddha overlooks Ngong Ping on Lantau Island."
+    },
+    "aliases": [
+      "天壇大佛"
+    ],
+    "region": "asia",
+    "modelLabel": "Tian Tan Buddha"
+  },
+  {
+    "id": "summer",
+    "region": "asia",
+    "modelLabel": "Summer Palace",
+    "name": {
+      "zh": "颐和园",
+      "en": "Summer Palace"
+    },
+    "city": {
+      "zh": "北京",
+      "en": "Beijing"
+    },
+    "intro": {
+      "zh": "昆明湖与万寿山构成这座皇家园林的山水格局。",
+      "en": "Kunming Lake and Longevity Hill anchor this imperial garden."
+    },
+    "aliases": []
+  },
+  {
+    "id": "tiananmen",
+    "region": "asia",
+    "modelLabel": "Tiananmen",
+    "name": {
+      "zh": "天安门",
+      "en": "Tiananmen"
+    },
+    "city": {
+      "zh": "北京",
+      "en": "Beijing"
+    },
+    "intro": {
+      "zh": "红墙和城楼坐落在北京中轴线上。",
+      "en": "This red-walled gate stands on Beijing’s historic central axis."
+    },
+    "aliases": []
+  },
+  {
+    "id": "potala",
+    "region": "asia",
+    "modelLabel": "Potala Palace",
+    "name": {
+      "zh": "布达拉宫",
+      "en": "Potala Palace"
+    },
+    "city": {
+      "zh": "拉萨",
+      "en": "Lhasa"
+    },
+    "intro": {
+      "zh": "红宫与白宫依山而建，俯瞰拉萨城区。",
+      "en": "The Red and White Palaces rise above Lhasa on Marpo Ri."
+    },
+    "aliases": []
+  },
+  {
+    "id": "jokhang",
+    "region": "asia",
+    "modelLabel": "Jokhang Temple",
+    "name": {
+      "zh": "大昭寺",
+      "en": "Jokhang Temple"
+    },
+    "city": {
+      "zh": "拉萨",
+      "en": "Lhasa"
+    },
+    "intro": {
+      "zh": "这座藏传佛教寺院坐落在拉萨老城的八廓街。",
+      "en": "This Tibetan Buddhist temple stands on the Barkhor circuit in the old city."
+    },
+    "aliases": []
+  },
+  {
+    "id": "leshan",
+    "region": "asia",
+    "modelLabel": "Leshan Giant Buddha",
+    "name": {
+      "zh": "乐山大佛",
+      "en": "Leshan Giant Buddha"
+    },
+    "city": {
+      "zh": "乐山",
+      "en": "Leshan"
+    },
+    "intro": {
+      "zh": "巨大的石刻弥勒坐像面向三江汇流处。",
+      "en": "This seated Buddha was carved into a cliff above the meeting of three rivers."
+    },
+    "aliases": []
+  },
+  {
+    "id": "longmen",
+    "region": "asia",
+    "modelLabel": "Longmen Grottoes",
+    "name": {
+      "zh": "龙门石窟",
+      "en": "Longmen Grottoes"
+    },
+    "city": {
+      "zh": "洛阳",
+      "en": "Luoyang"
+    },
+    "intro": {
+      "zh": "伊河两岸的崖壁上保存着众多佛教石窟。",
+      "en": "Buddhist grottoes line the limestone cliffs on both banks of the Yi River."
+    },
+    "aliases": []
+  },
+  {
+    "id": "bell",
+    "region": "asia",
+    "modelLabel": "Bell Tower of Xi'an",
+    "name": {
+      "zh": "西安钟楼",
+      "en": "Bell Tower of Xi'an"
+    },
+    "city": {
+      "zh": "西安",
+      "en": "Xi’an"
+    },
+    "intro": {
+      "zh": "木构钟楼立在西安老城四条大街的交会处。",
+      "en": "This timber bell tower marks the junction of the old city’s four main streets."
+    },
+    "aliases": []
+  },
+  {
+    "id": "garden",
+    "region": "asia",
+    "modelLabel": "Humble Administrator's Garden",
+    "name": {
+      "zh": "拙政园",
+      "en": "Humble Administrator's Garden"
+    },
+    "city": {
+      "zh": "苏州",
+      "en": "Suzhou"
+    },
+    "intro": {
+      "zh": "池水、亭榭与廊桥串起这座江南园林。",
+      "en": "Ponds, pavilions and covered walks shape this classical Suzhou garden."
+    },
+    "aliases": []
+  },
+  {
+    "id": "mukden",
+    "region": "asia",
+    "modelLabel": "Mukden Palace",
+    "name": {
+      "zh": "沈阳故宫",
+      "en": "Mukden Palace"
+    },
+    "city": {
+      "zh": "沈阳",
+      "en": "Shenyang"
+    },
+    "intro": {
+      "zh": "这是清代入关前建造的皇宫。",
+      "en": "This palace was built for the early Qing court before it moved to Beijing."
+    },
+    "aliases": []
+  },
+  {
+    "id": "macau",
+    "region": "asia",
+    "modelLabel": "Ruins of St. Paul's",
+    "name": {
+      "zh": "大三巴牌坊",
+      "en": "Ruins of St. Paul's"
+    },
+    "city": {
+      "zh": "澳门",
+      "en": "Macao"
+    },
+    "intro": {
+      "zh": "石雕立面是圣保禄教堂遗址最醒目的部分。",
+      "en": "A carved stone facade survives above the steps of the former church."
+    },
+    "aliases": []
+  },
+  {
+    "id": "taipei",
+    "region": "asia",
+    "modelLabel": "Taipei 101",
+    "name": {
+      "zh": "台北101",
+      "en": "Taipei 101"
+    },
+    "city": {
+      "zh": "台北",
+      "en": "Taipei"
+    },
+    "intro": {
+      "zh": "层层向上收束的塔身形似竹节。",
+      "en": "Its stacked sections recall the joints of a bamboo stem."
+    },
+    "aliases": []
+  },
+  {
+    "id": "petronas",
+    "region": "asia",
+    "modelLabel": "Petronas Twin Towers",
+    "name": {
+      "zh": "双子塔",
+      "en": "Petronas Twin Towers"
+    },
+    "city": {
+      "zh": "吉隆坡",
+      "en": "Kuala Lumpur"
+    },
+    "intro": {
+      "zh": "两座塔楼由一座高空连廊连接。",
+      "en": "A double-deck skybridge connects the twin towers."
+    },
+    "aliases": []
+  },
+  {
+    "id": "marina",
+    "region": "asia",
+    "modelLabel": "Marina Bay Sands Singapore",
+    "name": {
+      "zh": "滨海湾金沙",
+      "en": "Marina Bay Sands Singapore"
+    },
+    "city": {
+      "zh": "新加坡",
+      "en": "Singapore"
+    },
+    "intro": {
+      "zh": "船形空中花园横跨三座临海塔楼。",
+      "en": "A ship-shaped sky park spans three towers facing Marina Bay."
+    },
+    "aliases": []
+  },
+  {
+    "id": "angkor",
+    "region": "asia",
+    "modelLabel": "Angkor Wat",
+    "name": {
+      "zh": "吴哥窟",
+      "en": "Angkor Wat"
+    },
+    "city": {
+      "zh": "暹粒",
+      "en": "Siem Reap"
+    },
+    "intro": {
+      "zh": "护城河围绕着这座以莲花状塔楼闻名的寺庙。",
+      "en": "A broad moat surrounds this temple known for its lotus-shaped towers."
+    },
+    "aliases": []
+  },
+  {
+    "id": "fushimi",
+    "region": "asia",
+    "modelLabel": "Fushimi Inari Taisha",
+    "name": {
+      "zh": "伏见稻荷大社",
+      "en": "Fushimi Inari Taisha"
+    },
+    "city": {
+      "zh": "京都",
+      "en": "Kyoto"
+    },
+    "intro": {
+      "zh": "成排朱红色鸟居沿山路向上延伸。",
+      "en": "Rows of vermilion torii gates climb the forested mountainside."
+    },
+    "aliases": []
+  },
+  {
+    "id": "kinkaku",
+    "region": "asia",
+    "modelLabel": "Kinkaku-ji",
+    "name": {
+      "zh": "金阁寺",
+      "en": "Kinkaku-ji"
+    },
+    "city": {
+      "zh": "京都",
+      "en": "Kyoto"
+    },
+    "intro": {
+      "zh": "金色楼阁映在镜湖池中。",
+      "en": "The gold-covered pavilion is reflected in Kyoko-chi pond."
+    },
+    "aliases": []
+  },
+  {
+    "id": "osaka",
+    "region": "asia",
+    "modelLabel": "Osaka Castle",
+    "name": {
+      "zh": "大阪城",
+      "en": "Osaka Castle"
+    },
+    "city": {
+      "zh": "大阪",
+      "en": "Osaka"
+    },
+    "intro": {
+      "zh": "天守阁从层层石墙与护城河之上升起。",
+      "en": "The castle keep rises above stone ramparts and moats."
+    },
+    "aliases": []
+  },
+  {
+    "id": "seoul",
+    "region": "asia",
+    "modelLabel": "Gyeongbokgung Palace",
+    "name": {
+      "zh": "景福宫",
+      "en": "Gyeongbokgung Palace"
+    },
+    "city": {
+      "zh": "首尔",
+      "en": "Seoul"
+    },
+    "intro": {
+      "zh": "这是朝鲜王朝在汉阳兴建的主要宫殿。",
+      "en": "This was the main royal palace of the Joseon dynasty in its capital."
+    },
+    "aliases": []
+  },
+  {
+    "id": "pisa",
+    "region": "europe",
+    "modelLabel": null,
+    "name": {
+      "zh": "比萨斜塔",
+      "en": "Leaning Tower of Pisa"
+    },
+    "city": {
+      "zh": "比萨",
+      "en": "Pisa"
+    },
+    "intro": {
+      "zh": "这座向一侧倾斜的白色钟楼属于比萨主教座堂建筑群。",
+      "en": "This leaning marble bell tower is part of Pisa’s cathedral complex."
+    },
+    "aliases": []
+  },
+  {
+    "id": "eiffel",
+    "region": "europe",
+    "modelLabel": "Eiffel Tower",
+    "name": {
+      "zh": "埃菲尔铁塔",
+      "en": "Eiffel Tower"
+    },
+    "city": {
+      "zh": "巴黎",
+      "en": "Paris"
+    },
+    "intro": {
+      "zh": "这座铁塔为1889年巴黎世界博览会而建。",
+      "en": "This iron tower was built for the 1889 Paris World’s Fair."
+    },
+    "aliases": []
+  },
+  {
+    "id": "louvre",
+    "region": "europe",
+    "modelLabel": "Louvre Pyramid",
+    "name": {
+      "zh": "卢浮宫金字塔",
+      "en": "Louvre Pyramid"
+    },
+    "city": {
+      "zh": "巴黎",
+      "en": "Paris"
+    },
+    "intro": {
+      "zh": "玻璃金字塔坐落在卢浮宫的拿破仑庭院内。",
+      "en": "The glass pyramid stands in the Louvre’s Cour Napoléon."
+    },
+    "aliases": []
+  },
+  {
+    "id": "arc",
+    "region": "europe",
+    "modelLabel": "Arc de Triomphe",
+    "name": {
+      "zh": "凯旋门",
+      "en": "Arc de Triomphe"
+    },
+    "city": {
+      "zh": "巴黎",
+      "en": "Paris"
+    },
+    "intro": {
+      "zh": "这座纪念拱门位于香榭丽舍大街西端。",
+      "en": "This monumental arch stands at the western end of the Champs-Élysées."
+    },
+    "aliases": []
+  },
+  {
+    "id": "towerbridge",
+    "region": "europe",
+    "modelLabel": "Tower Bridge",
+    "name": {
+      "zh": "伦敦塔桥",
+      "en": "Tower Bridge"
+    },
+    "city": {
+      "zh": "伦敦",
+      "en": "London"
+    },
+    "intro": {
+      "zh": "两座桥塔守在泰晤士河的活动桥面两侧。",
+      "en": "Two towers flank this opening bridge over the Thames."
+    },
+    "aliases": []
+  },
+  {
+    "id": "westminster",
+    "region": "europe",
+    "modelLabel": "Palace of Westminster",
+    "name": {
+      "zh": "威斯敏斯特宫",
+      "en": "Palace of Westminster"
+    },
+    "city": {
+      "zh": "伦敦",
+      "en": "London"
+    },
+    "intro": {
+      "zh": "英国议会大厦沿泰晤士河岸展开。",
+      "en": "The British Houses of Parliament line the bank of the Thames."
+    },
+    "aliases": []
+  },
+  {
+    "id": "edinburgh",
+    "region": "europe",
+    "modelLabel": "Edinburgh Castle",
+    "name": {
+      "zh": "爱丁堡城堡",
+      "en": "Edinburgh Castle"
+    },
+    "city": {
+      "zh": "爱丁堡",
+      "en": "Edinburgh"
+    },
+    "intro": {
+      "zh": "这座城堡矗立在老城的火山岩高地上。",
+      "en": "This castle crowns a volcanic rock above the Old Town."
+    },
+    "aliases": []
+  },
+  {
+    "id": "gate",
+    "region": "europe",
+    "modelLabel": "Brandenburg Gate",
+    "name": {
+      "zh": "勃兰登堡门",
+      "en": "Brandenburg Gate"
+    },
+    "city": {
+      "zh": "柏林",
+      "en": "Berlin"
+    },
+    "intro": {
+      "zh": "这座新古典主义城门顶部立有四马战车雕像。",
+      "en": "A four-horse chariot crowns this neoclassical city gate."
+    },
+    "aliases": []
+  },
+  {
+    "id": "atomium",
+    "region": "europe",
+    "modelLabel": "Atomium",
+    "name": {
+      "zh": "原子球塔",
+      "en": "Atomium"
+    },
+    "city": {
+      "zh": "布鲁塞尔",
+      "en": "Brussels"
+    },
+    "intro": {
+      "zh": "九个金属球体组成一个放大的铁晶格。",
+      "en": "Nine metal spheres form an enlarged iron crystal lattice."
+    },
+    "aliases": []
+  },
+  {
+    "id": "trevi",
+    "region": "europe",
+    "modelLabel": "Trevi Fountain",
+    "name": {
+      "zh": "特雷维喷泉",
+      "en": "Trevi Fountain"
+    },
+    "city": {
+      "zh": "罗马",
+      "en": "Rome"
+    },
+    "intro": {
+      "zh": "巴洛克雕塑群嵌入了波利宫的立面。",
+      "en": "This Baroque fountain fills the facade of Palazzo Poli."
+    },
+    "aliases": []
+  },
+  {
+    "id": "whitehouse",
+    "region": "north-america",
+    "modelLabel": null,
+    "name": {
+      "zh": "白宫",
+      "en": "White House"
+    },
+    "city": {
+      "zh": "华盛顿哥伦比亚特区",
+      "en": "Washington, D.C."
+    },
+    "intro": {
+      "zh": "这座美国总统官邸的南北两面分别设有弧形和柱式门廊。",
+      "en": "The US president’s residence has a rounded south portico and a columned north entrance."
+    },
+    "aliases": []
+  },
+  {
+    "id": "golden",
+    "region": "north-america",
+    "modelLabel": "Golden Gate Bridge",
+    "name": {
+      "zh": "金门大桥",
+      "en": "Golden Gate Bridge"
+    },
+    "city": {
+      "zh": "旧金山",
+      "en": "San Francisco"
+    },
+    "intro": {
+      "zh": "橙红色悬索桥跨过旧金山湾的入海口。",
+      "en": "This orange suspension bridge spans the entrance to San Francisco Bay."
+    },
+    "aliases": []
+  },
+  {
+    "id": "brooklyn",
+    "region": "north-america",
+    "modelLabel": "Brooklyn Bridge",
+    "name": {
+      "zh": "布鲁克林大桥",
+      "en": "Brooklyn Bridge"
+    },
+    "city": {
+      "zh": "纽约",
+      "en": "New York City"
+    },
+    "intro": {
+      "zh": "石砌桥塔与钢索连起曼哈顿和布鲁克林。",
+      "en": "Stone towers and steel cables link Manhattan and Brooklyn."
+    },
+    "aliases": []
+  },
+  {
+    "id": "washington",
+    "region": "north-america",
+    "modelLabel": "Washington Monument",
+    "name": {
+      "zh": "华盛顿纪念碑",
+      "en": "Washington Monument"
+    },
+    "city": {
+      "zh": "华盛顿哥伦比亚特区",
+      "en": "Washington, D.C."
+    },
+    "intro": {
+      "zh": "这座方尖碑矗立在国家广场上。",
+      "en": "This obelisk rises above the National Mall."
+    },
+    "aliases": []
+  },
+  {
+    "id": "lincoln",
+    "region": "north-america",
+    "modelLabel": "Lincoln Memorial",
+    "name": {
+      "zh": "林肯纪念堂",
+      "en": "Lincoln Memorial"
+    },
+    "city": {
+      "zh": "华盛顿哥伦比亚特区",
+      "en": "Washington, D.C."
+    },
+    "intro": {
+      "zh": "纪念堂内的林肯坐像面向国家广场。",
+      "en": "A seated statue of Abraham Lincoln faces the National Mall."
+    },
+    "aliases": []
+  },
+  {
+    "id": "needle",
+    "region": "north-america",
+    "modelLabel": "Space Needle",
+    "name": {
+      "zh": "太空针塔",
+      "en": "Space Needle"
+    },
+    "city": {
+      "zh": "西雅图",
+      "en": "Seattle"
+    },
+    "intro": {
+      "zh": "飞碟状的塔顶是1962年世界博览会留下的地标。",
+      "en": "Its saucer-shaped top recalls the 1962 World’s Fair."
+    },
+    "aliases": []
+  },
+  {
+    "id": "cntower",
+    "region": "north-america",
+    "modelLabel": "CN Tower",
+    "name": {
+      "zh": "加拿大国家电视塔",
+      "en": "CN Tower"
+    },
+    "city": {
+      "zh": "多伦多",
+      "en": "Toronto"
+    },
+    "intro": {
+      "zh": "这座通信和观景塔矗立在安大略湖畔。",
+      "en": "This communications and observation tower overlooks Lake Ontario."
+    },
+    "aliases": []
+  },
+  {
+    "id": "empire",
+    "region": "north-america",
+    "modelLabel": "Empire State Building",
+    "name": {
+      "zh": "帝国大厦",
+      "en": "Empire State Building"
+    },
+    "city": {
+      "zh": "纽约",
+      "en": "New York City"
+    },
+    "intro": {
+      "zh": "这座装饰艺术风格的摩天楼立于曼哈顿中城。",
+      "en": "This Art Deco skyscraper rises above Midtown Manhattan."
+    },
+    "aliases": []
+  }
+]
