@@ -2,11 +2,13 @@
 
 English · [简体中文](README.zh-CN.md)
 
-WAiNK is a personal iPhone toy inspired by the WAiNK app in *Grand Theft Auto VI*. Point the rear camera at a car and hold the scan button for **0.8 seconds**. The result can show the make, model, generation, estimated paint color and game-style performance ratings. Release early to cancel.
+![](https://cdn.thetab.com/uploads/2026/11/claudias-canva-chaos-viii-19-940x480.png)
 
-Switch to **Landmarks** to identify **41 landmarks** across Asia, Europe and North America. Tap the supported-landmarks count to browse by name or city. A successful scan shows the landmark’s name, city and a one-sentence introduction.
+WAiNK is a personal iPhone toy inspired by the WAiNK app in **Grand Theft Auto VI**. Point the rear camera at a car and hold the scan button for one seconds. The result can show the make, model, generation, estimated paint color and game-style performance ratings. Release early to cancel.
 
-WAiNK runs only on iPhone with **iOS 17 or later**. The interface supports English and Simplified Chinese. Choose the app’s language in iOS Settings. In Chinese, the app is called **AI 爽窥**.
+Switch to **Landmarks** to identify 41 landmarks across Asia, Europe and North America. Tap the supported-landmarks count to browse by name or city. A successful scan shows the landmark’s name, city and a one-sentence introduction.
+
+WAiNK runs only on iPhone with **iOS 17 or later**. The interface supports English and Simplified Chinese. Choose the app’s language in iOS Settings.
 
 ## Build and install on your iPhone
 
@@ -35,6 +37,6 @@ Scanning works entirely offline, including on first launch. WAiNK collects no us
 
 ## Personal use
 
-This project is a toy for personal use only. It can misidentify vehicles and landmarks. Vehicle specifications, estimated performance and scores can be wrong and are unreliable for real-world decisions. And no, it cannot copy car keys.
+This project is for personal use only. It can misidentify vehicles and landmarks. Vehicle specifications, estimated performance and scores can be wrong and are unreliable for real-world decisions. And no, it cannot copy car keys.
 
 WAiNK is an unofficial fan project with no affiliation with Take-Two Interactive or Rockstar Games. Third-party models and reference materials retain their respective licenses. [Model licenses and image credits](App/Resources)
